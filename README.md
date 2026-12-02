@@ -1,16 +1,29 @@
-## Hi there 👋
+```text
+██╗  ██╗███████╗██╗   ██╗██╗███╗   ██╗
+██║ ██╔╝██╔════╝██║   ██║██║████╗  ██║
+█████╔╝ █████╗  ██║   ██║██║██╔██╗ ██║
+██╔═██╗ ██╔══╝  ╚██╗ ██╔╝██║██║╚██╗██║
+██║  ██╗███████╗ ╚████╔╝ ██║██║ ╚████║
+╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚═╝╚═╝  ╚═══╝
+> software engineer · go · typescript · python · learning rust 🦀
+```
 
-<!--
-**KevinRichardXavier/KevinRichardXavier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/445.gif" alt="Garchomp" />
 
-Here are some ideas to get you started:
+**Olá, eu sou o Kevin** 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Software Engineer na **MineOS** — gestão de frota e despacho para mineração
+- 🎓 Estudante na **FIAP**
+- 🦀 Aprendendo **Rust**
+- 🎮 Pokémon, pixel art e ASCII art nas horas vagas
+
+### 🧰 Stack
+
+<img src="https://skillicons.dev/icons?i=go,ts,react,nextjs,python,rust&theme=dark" alt="Go, TypeScript, React, Next.js, Python, Rust" />
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/472.gif" alt="Gliscor" /><br />
+  <sub>a wild Gliscor appeared!</sub>
+</p>
