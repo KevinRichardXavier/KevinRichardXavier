@@ -7,7 +7,7 @@
 - 💼 Software Engineer at **MineOS**, building fleet management and dispatch systems for mining
 - 🎓 Student at **FIAP**
 - 🦀 Currently learning **Rust**
-- 🎮 Into Pokémon, pixel art and ASCII art
+- 🎮 In my free time I like listening to music and playing Pokemon
 
 ### 🧰 Stack
 
