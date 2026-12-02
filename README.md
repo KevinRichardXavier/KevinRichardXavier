@@ -10,20 +10,13 @@
 
 <img align="right" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/445.gif" alt="Garchomp" />
 
-**Olá, eu sou o Kevin** 👋
+**Hi, I'm Kevin** 👋
 
-- 💼 Software Engineer na **MineOS** — gestão de frota e despacho para mineração
-- 🎓 Estudante na **FIAP**
-- 🦀 Aprendendo **Rust**
-- 🎮 Pokémon, pixel art e ASCII art nas horas vagas
+- 💼 Software Engineer at **MineOS**, building fleet management and dispatch systems for mining
+- 🎓 Student at **FIAP**
+- 🦀 Currently learning **Rust**
+- 🎮 Into Pokémon, pixel art and ASCII art
 
 ### 🧰 Stack
 
 <img src="https://skillicons.dev/icons?i=go,ts,react,nextjs,python,rust&theme=dark" alt="Go, TypeScript, React, Next.js, Python, Rust" />
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/472.gif" alt="Gliscor" /><br />
-  <sub>a wild Gliscor appeared!</sub>
-</p>
